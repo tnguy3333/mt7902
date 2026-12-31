@@ -1,5 +1,10 @@
 # MediaTek MT7902 Driver
 
+> [!TIP]
+> Ubuntu 24.04 or Linux Mint with kernel 6.8 (6.8.0-149 or newer)? This fork has a driver that works there: https://github.com/Helias/mt7902/tree/fix-ubuntu-6.8
+>
+> Kernel 7.1 and newer support the MT7902 without an extra driver.
+
 This is a work in progress MT7902 driver for Linux. Currently, the driver is able to complete the WPA2 handshake but fails to get an IP. 
 Falling back to software decryption, it sometimes is able to briefly connect to the internet, but ideally we want to get the firmware decryption working.
 
